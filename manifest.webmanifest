@@ -1,0 +1,22 @@
+{
+  "name": "Evalbook",
+  "short_name": "Evalbook",
+  "description": "기록관리 평가 자체평가표의 지표 구조·실적값·근거자료·자체점수·목표·감점·검토·공개를 여덟 신호로 판정하고 근거 없는 지표를 짚습니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f2ea",
+  "theme_color": "#26304f",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

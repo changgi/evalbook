@@ -1,0 +1,16 @@
+{
+  "name": "evalbook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Evalbook — 기록관리 평가 자체평가표의 지표 구조·실적·근거·자체점수·목표·감점·검토·공개를 여덟 신호로 판정하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --pool=forks",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}
