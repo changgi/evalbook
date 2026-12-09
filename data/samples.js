@@ -7,7 +7,7 @@ const BAD_KO = HEAD_KO + `
 1-1,업무기반,정량,기록관리 기본계획 수립,10,1,건,1,0,10,기본계획 원문,p.12,2025-12-20,0,,김기록,박검토,2026-01-15,,공개
 1-2,업무기반,정량,기록관리 시설·장비 구축,5,3,건,3,2,,시설 점검표,,2026-01-05,0,,김기록,박검토,2026-01-15,,공개
 1-3,업무기반,정량,전담조직 및 인력배치,,2,명,3,2,4,,,미정,0,,김기록,박검토,2026-01-15,,공개
-1-4,업무기반,정량,기록관리 교육 실시 및 이수,10,86,%,90,81,9,교육 이수 대장,2쪽,2026-01-10,0,,김기록,박검토,,공개
+1-4,업무기반,정량,기록관리 교육 실시 및 이수,10,86,%,90,81,9,교육 이수 대장,2쪽,2026-01-10,0,,김기록,박검토,,,
 2-1,업무추진,정량,기록관리 지도·감독 실시,10,4,회,4,4,12,지도점검 결과,4쪽,,0,,,박검토,2026-01-15,,공개
 2-2,업무추진,정량,처리과 기록물의 기록관 이관,10,92,,,88,9,이관 대장,p.7,2026-01-12,0,,김기록,박검토,2026-01-15,,공개
 2-3,업무추진,정량,국가기록원으로 기록물 이관,10,,건,1,1,0,,,,0,,,박검토,2026-01-15,,공개
@@ -33,7 +33,7 @@ const BAD_EN = HEAD_EN + `
 1-1,Foundation,Quantitative,Records management master plan,10,1,case,1,0,10,Master plan text,p.12,2025-12-20,0,,Kim Gi-rok,Park Geom-to,2026-01-15,,Public
 1-2,Foundation,Quantitative,Records facility and equipment,5,3,case,3,2,,Facility checklist,,2026-01-05,0,,Kim Gi-rok,Park Geom-to,2026-01-15,,Public
 1-3,Foundation,Quantitative,Dedicated organisation and staff,,2,person,3,2,4,,,Unset,0,,Kim Gi-rok,Park Geom-to,2026-01-15,,Public
-1-4,Foundation,Quantitative,Records training and completion,10,86,%,90,81,9,Training ledger,p.2,2026-01-10,0,,Kim Gi-rok,Park Geom-to,,Public
+1-4,Foundation,Quantitative,Records training and completion,10,86,%,90,81,9,Training ledger,p.2,2026-01-10,0,,Kim Gi-rok,Park Geom-to,,,
 2-1,Delivery,Quantitative,Records guidance and supervision,10,4,time,4,4,12,Supervision results,p.4,,0,,,Park Geom-to,2026-01-15,,Public
 2-2,Delivery,Quantitative,Transfer from offices to the records centre,10,92,,,88,9,Transfer ledger,p.7,2026-01-12,0,,Kim Gi-rok,Park Geom-to,2026-01-15,,Public
 2-3,Delivery,Quantitative,Transfer to the National Archives,10,,case,1,1,0,,,,0,,,Park Geom-to,2026-01-15,,Public
